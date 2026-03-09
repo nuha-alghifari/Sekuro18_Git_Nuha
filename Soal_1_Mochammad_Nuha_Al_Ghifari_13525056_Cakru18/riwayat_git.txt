@@ -1,0 +1,7 @@
+*   c572ed6 feat: menyelesaikan merge conflict
+|\  
+| * 6975215 docs: tambah komentar versi 1
+* | 4a9f8f6 docs: menambahkan komentar versi 2
+|/  
+* 51cd3c8 inisiasi github
+* 802a7dd inisiasi github
