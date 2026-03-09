@@ -1,0 +1,30 @@
+  104  cd
+  105  mkdir recovery_ops
+  106  cd recovery_ops/
+  107  git branch
+  108  wget https://raw.githubusercontent.com/aryadiiptaa/YESS/refs/heads/main/system_raw.txt
+  109  head -n 1260 system_raw.txt | tail -n 11 > recovered_sector.txt && rm system_raw.txt
+  110  code .
+  111  cd
+  112  cd sekuro/
+  113  cd Soal_2_Mochammad_Nuha_Al_Ghifari_13525056_Cakru18/
+  114  cp "/mnt/c/Users/BSI SCHOLARSHIP/Documents/New folder/bukti_vscode.png" .
+  115  ls
+  116  cd
+  117  cd recovery_ops/
+  118  ls
+  119  mv recovered_sector.txt > sekuro
+  120  mv recovered_sector.txt * sekuro 
+  121  cd
+  122  cd sekuro/
+  123  ls
+  124  mv recovered_sector.txt ~/sekuro/Soal_2_Mochammad_Nuha_Al_Ghifari_13525056_Cakru18/
+  125  cd
+  126  cd recovery_ops/
+  127  mv recovered_sector.txt ~/sekuro/Soal_2_Mochammad_Nuha_Al_Ghifari_13525056_Cakru18/
+  128  cd
+  129  cd sekuro/
+  130  cd Soal_2_Mochammad_Nuha_Al_Ghifari_13525056_Cakru18/
+  131  ls
+  132  cp "/mnt/c/Users/BSI SCHOLARSHIP/Documents/New folder/bukti_vscode.png" .
+  133  history | tail -n 30 > history_audit.txt
